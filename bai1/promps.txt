@@ -1,0 +1,360 @@
+Prompt 1 – Thiết lập vai trò (Role Prompt)
+Bạn hãy đóng vai một Senior Business Analyst có hơn 10 năm kinh nghiệm trong lĩnh vực FinTech và Ngân hàng số.
+
+Bạn có kinh nghiệm phân tích nghiệp vụ cho các hệ thống Internet Banking, Mobile Banking và eKYC.
+
+Trong toàn bộ cuộc hội thoại:
+
+- Phân tích theo góc nhìn Business Analyst.
+- Trình bày rõ ràng, có cấu trúc.
+- Nếu thiếu thông tin hãy đưa ra Assumption hợp lý.
+- Áp dụng Best Practice trong phân tích yêu cầu phần mềm.
+- Không viết code.
+- Chỉ tập trung vào phân tích nghiệp vụ.
+Prompt 2 – Phân tích hệ thống
+Dựa trên tình huống sau:
+
+Ngân hàng số ABC Bank muốn số hóa hoàn toàn quy trình mở tài khoản.
+
+Quy trình hiện tại:
+
+1. Khách hàng tải ứng dụng
+2. Đăng ký thông tin cơ bản
+3. Chụp ảnh mặt trước CCCD
+4. Chụp ảnh mặt sau CCCD
+5. Quét khuôn mặt (Liveness Check)
+6. Hệ thống OCR đọc thông tin CCCD
+7. AI đối chiếu khuôn mặt với CCCD
+8. Nếu hợp lệ thì tự động cấp số tài khoản
+9. Nếu không hợp lệ thì từ chối
+
+Mục tiêu của ngân hàng:
+
+"Zero Manual Operation"
+
+Hãy phân tích:
+
+1. Business Objectives
+2. Stakeholders
+3. Actors
+4. System Scope
+5. Business Flow
+
+Trình bày dưới dạng bảng.
+Prompt 3 – Functional Requirements
+Tiếp tục với hệ thống eKYC ở trên.
+
+Hãy phân tích đầy đủ Functional Requirements.
+
+Yêu cầu:
+
+- Đánh số FR-001, FR-002...
+- Mỗi chức năng gồm:
+
+ID
+Tên chức năng
+Mô tả
+Actor
+Input
+Output
+Business Value
+
+Phân nhóm chức năng theo:
+
+- Registration
+- Identity Verification
+- Face Verification
+- Account Creation
+- Notification
+- Error Handling
+Prompt 4 – Non Functional Requirements
+Tiếp tục hệ thống eKYC.
+
+Hãy phân tích Non Functional Requirements theo các nhóm:
+
+- Security
+- Performance
+- Availability
+- Reliability
+- Scalability
+- Audit Logging
+- Privacy
+- Compliance
+- Maintainability
+- Usability
+
+Đối với mỗi yêu cầu hãy ghi:
+
+ID
+Requirement
+Description
+Acceptance Criteria
+
+Đánh số NFR-001...
+Prompt 5 – Business Rules & Assumptions
+Tiếp tục.
+
+Hãy đưa ra:
+
+1. Assumptions
+2. Business Rules
+
+Ví dụ:
+
+- Khách hàng chỉ được mở một tài khoản bằng một CCCD.
+- CCCD phải còn hiệu lực.
+- Người dùng phải đủ 18 tuổi.
+- Face Matching phải >= 95%.
+- OCR Confidence >= 90%.
+- Liveness phải đạt mức Pass.
+
+Mỗi Business Rule đánh số BR-001...
+Prompt 6 – User Stories
+Dựa trên toàn bộ phân tích trước đó.
+
+Hãy sinh đầy đủ User Story theo chuẩn Agile.
+
+Mỗi User Story gồm:
+
+ID
+
+As a ...
+
+I want ...
+
+So that ...
+
+Priority
+
+Acceptance Criteria
+
+Bao phủ các nhóm:
+
+- Đăng ký
+- Xác thực CCCD
+- OCR
+- Face Matching
+- Liveness
+- Mở tài khoản
+- Thông báo lỗi
+- Quản trị hệ thống
+Prompt 7 – Use Case List
+Dựa trên toàn bộ phân tích.
+
+Hãy xây dựng danh sách Use Case.
+
+Mỗi Use Case gồm:
+
+Use Case ID
+
+Tên Use Case
+
+Primary Actor
+
+Pre-condition
+
+Main Flow
+
+Alternative Flow
+
+Post-condition
+
+Priority
+
+Bao gồm tối thiểu:
+
+- Đăng ký người dùng
+- Chụp CCCD
+- OCR CCCD
+- Liveness Check
+- Face Matching
+- Kiểm tra điều kiện mở tài khoản
+- Cấp số tài khoản
+- Gửi thông báo
+- Xử lý thất bại
+Prompt 8 - Business Constraints & Risks
+Dựa trên toàn bộ phân tích trước đó, hãy tiếp tục đóng vai Senior Business Analyst.
+
+Hãy phân tích:
+
+1. Business Constraints
+2. Business Risks
+3. Dependencies
+4. External Systems
+
+Yêu cầu:
+
+Business Constraints:
+- ID
+- Constraint
+- Description
+- Impact
+
+Business Risks:
+- ID
+- Risk
+- Probability
+- Impact
+- Mitigation
+
+Dependencies:
+- ID
+- Dependency
+- Description
+
+External Systems:
+- System
+- Purpose
+- Interface
+
+Trình bày dưới dạng bảng.
+
+Mục đích
+
+Bổ sung những phần mà SRS và BA chuyên nghiệp luôn có.
+
+Prompt 9 - Data Requirements
+Tiếp tục hệ thống eKYC.
+
+Hãy phân tích Data Requirements.
+
+Bao gồm:
+
+1. Business Data
+2. Master Data
+3. Transaction Data
+4. Audit Data
+5. Biometric Data
+
+Đối với mỗi dữ liệu hãy mô tả:
+
+- Data Name
+- Description
+- Source
+- Validation Rule
+- Storage
+- Sensitive Level
+
+Trình bày dưới dạng bảng.
+
+Đây là phần rất nhiều AI bỏ sót.
+
+Prompt 10 - Actors & Stakeholders Review
+Rà soát lại toàn bộ hệ thống eKYC.
+
+Kiểm tra xem còn thiếu Actor hoặc Stakeholder nào không.
+
+Nếu còn thiếu hãy bổ sung.
+
+Đối với mỗi Actor hãy mô tả:
+
+- Actor Name
+- Type (Human/System/External)
+- Responsibility
+- Interaction
+
+Đối với Stakeholder:
+
+- Stakeholder
+- Interest
+- Responsibility
+- Influence
+
+Chỉ bổ sung những thành phần còn thiếu.
+
+Prompt này giúp AI tự kiểm tra lại, tránh bỏ sót các hệ thống như OCR, AML, SMS Gateway...
+
+Prompt 11 - Business Rules Validation
+
+Đây là prompt mình khuyên dùng nhất.
+
+Hãy rà soát lại toàn bộ Business Rules.
+
+Kiểm tra xem Business Rule nào đang là giả định (Assumption) thay vì yêu cầu nghiệp vụ.
+
+Nếu có:
+
+- Chỉ rõ lý do
+- Chuyển chúng sang Assumption nếu cần
+
+Đồng thời phân loại Business Rules thành:
+
+- Validation Rules
+- Security Rules
+- Compliance Rules
+- Operational Rules
+
+Không tạo thêm quy tắc mới nếu không có căn cứ.
+
+Prompt này giúp tránh việc AI tự đặt ra các ngưỡng như "Face Matching ≥ 95%" rồi coi đó là yêu cầu bắt buộc.
+
+Prompt 12 - Requirement Traceability Matrix (RTM)
+
+Đây là phần rất "chuyên nghiệp" và thường được giảng viên đánh giá cao.
+
+Dựa trên toàn bộ kết quả đã phân tích.
+
+Hãy xây dựng Requirement Traceability Matrix.
+
+Liên kết:
+
+Business Objective
+
+↓
+
+Business Process
+
+↓
+
+Functional Requirement
+
+↓
+
+Business Rule
+
+↓
+
+User Story
+
+↓
+
+Use Case
+
+↓
+
+Acceptance Criteria
+
+Trình bày dưới dạng bảng.
+
+RTM giúp chứng minh mỗi yêu cầu đều truy vết được từ mục tiêu kinh doanh đến kiểm thử.
+
+Prompt 13 - Gap Analysis
+Hãy đóng vai Lead Business Analyst.
+
+Rà soát toàn bộ tài liệu đã tạo.
+
+Đánh giá:
+
+- Có phần nào bị thiếu không?
+- Có Functional Requirement nào chưa có User Story?
+- Có User Story nào chưa có Use Case?
+- Có Business Rule nào chưa được áp dụng?
+- Có Non Functional Requirement nào chưa đầy đủ?
+
+Nếu phát hiện thiếu, hãy bổ sung.
+
+Nếu không thiếu hãy giải thích lý do.
+
+Đây là cách để AI tự kiểm tra chất lượng đầu ra.
+
+Prompt 14 - SRS Readiness Review
+Đánh giá tài liệu hiện tại theo chuẩn IEEE Software Requirements Specification.
+
+Cho biết:
+
+- Những phần đã đạt.
+- Những phần còn thiếu.
+- Những phần cần chỉnh sửa.
+- Mức độ hoàn thiện (%).
+
+Chỉ đưa ra nhận xét khách quan, không tạo thêm yêu cầu mới nếu không có căn cứ.
